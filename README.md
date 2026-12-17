@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="YAFI0X%20Banner.png" alt="YAFI0X Cybersecurity Banner" width="100%">
+</p>
+
 # Hey, I'm Yafi Sheikh 👋
 
 ### Aspiring Penetration Tester | Security Analyst | CSE Student
