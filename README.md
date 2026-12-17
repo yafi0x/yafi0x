@@ -59,7 +59,7 @@ Repositories will be added here as I complete and document each project.
 
 - **GitHub:** [@yafi0x](https://github.com/yafi0x)
 - **LinkedIn:** [Yafi Sheikh](https://www.linkedin.com/in/yafi-sheikh/)
-- **Email:** arafsheikh14325@gmail.com
+- **Email:** yafisheikharaf@gmail.com
 
 ---
 
