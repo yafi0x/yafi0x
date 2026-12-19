@@ -48,24 +48,25 @@ My personal website showcasing my background, technical interests, projects, and
 
 ## Technical Skills
 
-**Programming & Web Technologies**
+**Programming & Development**
 - Python
 - C++
 - JavaScript
 - HTML and CSS
-- Object-Oriented Programming fundamentals
-
-**Data & Web**
 - JSON
+- Object-Oriented Programming
 - SQLite and SQL fundamentals
-- HTTP/HTTPS, DNS, and TLS fundamentals
+- Python automation and scripting
 
-**Cybersecurity Fundamentals**
-- Network reconnaissance and enumeration
-- TCP/IP and common network services
-- Web application security concepts
-- Vulnerability assessment fundamentals
+**Cybersecurity & Networking**
+- Linux administration and networking
+- Network discovery, reconnaissance, and enumeration
+- TCP/IP, DNS, HTTP/HTTPS, and TLS
+- Web application security
+- Vulnerability assessment
+- Security monitoring and log analysis
 - Security headers and TLS certificate inspection
+- Practical penetration testing in authorized lab environments
 - Basic security reporting and responsible testing
 
 **Tools & Platforms**
@@ -77,30 +78,7 @@ My personal website showcasing my background, technical interests, projects, and
 - Oracle VirtualBox
 - PySide6
 
-**Currently Building**
-- Python-based security automation
-- Command-line and desktop applications
-- JSON and HTML security reports
-
-**Next Skills to Develop**
-- Bash scripting for Linux automation
-- PowerShell scripting for Windows administration
-- SQL and database security
-- JavaScript for understanding client-side web security
-- Burp Suite for web application testing
-- Git, Linux permissions, processes, and networking in more depth
-
-*This list reflects my current skills, project experience, and learning goals. Items under “Next Skills to Develop” are learning priorities, not claimed proficiencies.*
-
-## Currently Learning
-
-- Linux administration and networking.
-- Network discovery and enumeration.
-- Python automation for security tasks.
-- Web application security.
-- Vulnerability assessment fundamentals.
-- Security monitoring and log analysis.
-- Practical penetration testing in authorized labs.
+*I have working knowledge and hands-on experience with these areas and continue to develop my skills through practical projects and lab exercises.*
 
 ## Education
 
