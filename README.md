@@ -1,66 +1,106 @@
 <p align="center">
-  <img src="YAFI0X%20Banner.png" alt="YAFI0X Cybersecurity Banner" width="100%">
+  <img src="YAFI0X%20Banner.png" alt="Yafi Sheikh — Cybersecurity" width="100%">
 </p>
 
-# Hey, I'm Yafi Sheikh 👋
+<h1 align="center">Hi, I'm Yafi Sheikh 👋</h1>
 
-### Aspiring Penetration Tester | Security Analyst | CSE Student
+<h3 align="center">CSE Student | Cybersecurity Learner | Aspiring Penetration Tester</h3>
 
-I'm a Computer Science and Engineering student from Bangladesh, building my foundation in cybersecurity through hands-on labs, practical projects, and continuous learning.
-
-My goal is to develop the skills to identify vulnerabilities, understand threats, and help make systems more secure.
+<p align="center">
+  <a href="https://yafi0x.github.io/">Portfolio</a> •
+  <a href="https://github.com/yafi0x">GitHub</a> •
+  <a href="https://www.linkedin.com/in/yafi-sheikh/">LinkedIn</a>
+</p>
 
 ---
 
-## 🎯 Cybersecurity Interests
+## About Me
 
-- 🔴 **Penetration Testing** — Reconnaissance, vulnerability assessment, and web security.
-- 🔵 **Security Operations (SOC)** — Threat detection, log analysis, incident response, and security monitoring.
-- 🐧 **Linux & Networking** — Building strong foundations for practical security work.
-- 🐍 **Python for Security** — Learning to automate tasks and develop security tools.
+I'm a Computer Science and Engineering student from Bangladesh interested in cybersecurity, software development, and computer networks.
 
-## 🛠️ Tools & Technologies
+I enjoy building practical applications, exploring security concepts, and learning how systems work and how they can be secured.
 
-**Currently learning**
+My current focus is on Python-based security automation, network reconnaissance, web security fundamentals, and penetration testing in authorized environments.
 
-- Operating Systems: Linux, Windows
-- Security Environment: Kali Linux
-- Programming: Python, C++
-- Networking: TCP/IP, DNS, HTTP/HTTPS
-- Tools: Nmap, Wireshark, Git, VirtualBox
+## Featured Projects
 
-*This toolkit will grow as I gain practical experience.*
+### [ReconX — Reconnaissance & Automation Toolkit](https://github.com/yafi0x/ReconX)
 
-## 📚 Current Learning Journey
+A Python-based reconnaissance toolkit designed for learning and authorized security assessments.
 
-- [ ] Linux fundamentals and command line
-- [ ] Computer networking fundamentals
-- [ ] Python scripting for cybersecurity
-- [ ] Network reconnaissance with Nmap
-- [ ] Packet analysis with Wireshark
-- [ ] Web application security fundamentals
-- [ ] Security monitoring and log analysis
-- [ ] Hands-on penetration testing labs
+- DNS and WHOIS information gathering.
+- Passive subdomain discovery through multiple Certificate Transparency providers.
+- TLS certificate inspection.
+- HTTPS security-header analysis.
+- Web technology fingerprinting.
+- Command-line and PySide6 desktop interfaces.
+- JSON and HTML report generation.
 
-## 🧪 Labs & Projects
+**Technologies:** Python, PySide6, Rich, Pytest.
 
-I'm documenting my learning journey through practical exercises, notes, scripts, and authorized security labs.
+### [Personal Portfolio](https://github.com/yafi0x/yafi0x.github.io)
 
-Repositories will be added here as I complete and document each project.
+My personal website showcasing my background, technical interests, projects, and learning journey.
 
-## 📈 My Philosophy
+**Technologies:** HTML, CSS, JavaScript.
 
-- Learn the fundamentals before relying on tools.
-- Practice only in authorized environments.
-- Document what I learn.
-- Build practical skills through consistency.
+**Live:** [yafi0x.github.io](https://yafi0x.github.io/)
 
-## 🤝 Connect With Me
+## Technical Skills
 
+**Programming**
+- Python
+- C++
+- Object-Oriented Programming fundamentals
+
+**Cybersecurity**
+- Network reconnaissance fundamentals
+- DNS and TCP/IP fundamentals
+- HTTP/HTTPS and TLS fundamentals
+- Web application security fundamentals
+- Security assessment concepts
+
+**Tools**
+- Nmap
+- Wireshark
+- Git and GitHub
+- Oracle VirtualBox
+- Kali Linux
+
+**Technologies**
+- Linux and Windows
+- Python automation
+- PySide6
+- SQLite
+- HTML, CSS, JavaScript
+
+*Skills represent my current learning and hands-on experience, not professional proficiency in every area.*
+
+## Currently Learning
+
+- Linux administration and networking.
+- Network discovery and enumeration.
+- Python automation for security tasks.
+- Web application security.
+- Vulnerability assessment fundamentals.
+- Security monitoring and log analysis.
+- Practical penetration testing in authorized labs.
+
+## Education
+
+**BSc in Computer Science and Engineering**
+
+Canadian University of Bangladesh
+
+## Connect With Me
+
+- **Portfolio:** [yafi0x.github.io](https://yafi0x.github.io/)
 - **GitHub:** [@yafi0x](https://github.com/yafi0x)
 - **LinkedIn:** [Yafi Sheikh](https://www.linkedin.com/in/yafi-sheikh/)
-- **Email:** [Send Me an Email](https://mail.google.com/mail/?view=cm&fs=1&to=yafisheikharaf@gmail.com)
+- **Email:** [Contact Me](mailto:arafsheikh14325@gmail.com)
 
 ---
 
-*"Understand the system. Find the weakness. Make it stronger."*
+<p align="center">
+  <em>Learn continuously. Build practically. Practice responsibly.</em>
+</p>
