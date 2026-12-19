@@ -48,33 +48,49 @@ My personal website showcasing my background, technical interests, projects, and
 
 ## Technical Skills
 
-**Programming**
+**Programming & Web Technologies**
 - Python
 - C++
+- JavaScript
+- HTML and CSS
 - Object-Oriented Programming fundamentals
 
-**Cybersecurity**
-- Network reconnaissance fundamentals
-- DNS and TCP/IP fundamentals
-- HTTP/HTTPS and TLS fundamentals
-- Web application security fundamentals
-- Security assessment concepts
+**Data & Web**
+- JSON
+- SQLite and SQL fundamentals
+- HTTP/HTTPS, DNS, and TLS fundamentals
 
-**Tools**
+**Cybersecurity Fundamentals**
+- Network reconnaissance and enumeration
+- TCP/IP and common network services
+- Web application security concepts
+- Vulnerability assessment fundamentals
+- Security headers and TLS certificate inspection
+- Basic security reporting and responsible testing
+
+**Tools & Platforms**
 - Nmap
 - Wireshark
 - Git and GitHub
+- Linux and Kali Linux
+- Windows and PowerShell
 - Oracle VirtualBox
-- Kali Linux
-
-**Technologies**
-- Linux and Windows
-- Python automation
 - PySide6
-- SQLite
-- HTML, CSS, JavaScript
 
-*Skills represent my current learning and hands-on experience, not professional proficiency in every area.*
+**Currently Building**
+- Python-based security automation
+- Command-line and desktop applications
+- JSON and HTML security reports
+
+**Next Skills to Develop**
+- Bash scripting for Linux automation
+- PowerShell scripting for Windows administration
+- SQL and database security
+- JavaScript for understanding client-side web security
+- Burp Suite for web application testing
+- Git, Linux permissions, processes, and networking in more depth
+
+*This list reflects my current skills, project experience, and learning goals. Items under “Next Skills to Develop” are learning priorities, not claimed proficiencies.*
 
 ## Currently Learning
 
