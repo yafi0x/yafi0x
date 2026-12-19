@@ -22,11 +22,11 @@ I enjoy building practical applications, exploring security concepts, and learni
 
 My current focus is on Python-based security automation, network reconnaissance, web security fundamentals, and penetration testing in authorized environments.
 
-## Featured Projects
+## Labs & Projects
 
 ### [ReconX — Reconnaissance & Automation Toolkit](https://github.com/yafi0x/ReconX)
 
-A Python-based reconnaissance toolkit designed for learning and authorized security assessments.
+A Python-based reconnaissance toolkit developed for learning and authorized security assessments.
 
 - DNS and WHOIS information gathering.
 - Passive subdomain discovery through multiple Certificate Transparency providers.
@@ -91,7 +91,6 @@ Canadian University of Bangladesh
 - **Portfolio:** [yafi0x.github.io](https://yafi0x.github.io/)
 - **GitHub:** [@yafi0x](https://github.com/yafi0x)
 - **LinkedIn:** [Yafi Sheikh](https://www.linkedin.com/in/yafi-sheikh/)
-- **Email:** [Contact Me](mailto:arafsheikh14325@gmail.com)
 
 ---
 
