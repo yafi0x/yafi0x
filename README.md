@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi, I'm Yafi Sheikh 👋</h1>
 
-<h3 align="center">CSE Student | Cybersecurity Learner | Aspiring Penetration Tester</h3>
+<h3 align="center">CSE Student | Cybersecurity Learner | Aspiring Penetration Tester & Security Analyst</h3>
 
 <p align="center">
   <a href="https://yafi0x.github.io/">Portfolio</a> •
