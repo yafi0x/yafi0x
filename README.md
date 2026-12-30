@@ -24,6 +24,18 @@ My current focus is on Python-based security automation, network reconnaissance,
 
 ## Labs & Projects
 
+### [Linux Security Hardening & Purple Team Validation](https://github.com/yafi0x/linux-security-hardening-purple-team)
+
+An Ansible-driven Ubuntu Server 24.04 hardening lab with CIS Level 1 assessment and controlled SSH attack-to-log validation.
+
+- Automated hardening across SSH, PAM, UFW, sysctl, AppArmor, auditd, GRUB, filesystem and integrity controls.
+- Achieved a **98.33% applicable-rule pass rate** in the final privileged CIS Level 1 Server assessment (353 pass, 6 documented exceptions, 0 errors).
+- Tested invalid-user and unauthorised public-key SSH attempts from Kali and correlated results with Ubuntu journal, authentication and auditd records.
+- Documented all six retained OpenSCAP exceptions, residual risks and compensating controls.
+- Includes reproducible setup instructions, Ansible roles, playbooks and reviewed validation evidence.
+
+**Technologies:** Ubuntu Server 24.04, Kali Linux, Ansible, OpenSCAP, auditd, UFW, AppArmor, PAM.
+
 ### [ReconX — Reconnaissance & Automation Toolkit](https://github.com/yafi0x/ReconX)
 
 A Python-based reconnaissance toolkit developed for learning and authorized security assessments.
